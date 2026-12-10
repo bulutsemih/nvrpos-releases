@@ -60,7 +60,7 @@ Setup opens the firewall for these ports. Use a fixed IP for the PC (or a DHCP r
 
 ### Trial and license
 
-- Without a license nvrpos runs as a **14-day trial** with every feature. When the trial ends the video stops.
+- Without a license nvrpos runs as a **14-day trial** with every feature. During the trial a band along the bottom of the picture shows the days left, the price and how to reach us. When the trial ends the video stops.
 - To license a PC, press **Request license** in the setup window. Your details and the PC's machine code are sent to us. When the license is issued, the program fetches the key by itself and it also arrives by e-mail.
 - A license belongs to one computer (its machine code). Reinstalling nvrpos on the same Windows keeps the license.
 
@@ -132,7 +132,7 @@ Kurulum bu portlar için güvenlik duvarını açar. NVR'ın bilgisayarı her za
 
 ### Deneme ve lisans
 
-- Lisans olmadan nvrpos bütün özellikleriyle **14 gün deneme** olarak çalışır. Deneme süresi bitince görüntü durur.
+- Lisans olmadan nvrpos bütün özellikleriyle **14 gün deneme** olarak çalışır. Deneme süresince görüntünün altındaki şeritte kalan gün, fiyat ve iletişim bilgisi yazar. Deneme süresi bitince görüntü durur.
 - Lisans için kurulum penceresinde **Lisans iste** düğmesine basın. Bilgileriniz ve bilgisayarın makine kodu bize ulaşır. Lisans verildiğinde program anahtarı kendisi alır, anahtar ayrıca e-postayla da gelir.
 - Lisans tek bir bilgisayara (makine koduna) aittir. Aynı Windows'a nvrpos'u yeniden kurmak lisansı korur.
 
