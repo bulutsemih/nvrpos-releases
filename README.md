@@ -39,6 +39,13 @@ No capture card, HDMI splitter or extra hardware is needed. One small program ru
 - An NVR or VMS that can add ONVIF Profile S cameras or generic RTSP streams.
 - Internet during setup, to download OpenH264 from Cisco. Without internet, put the `openh264-…dll` file next to the setup file.
 
+### Before installing
+
+- **Antivirus:** turn it off until setup ends, or add `C:\Program Files\nvrpos` as an exception; turn it back on afterwards. *Why:* nvrpos captures the screen, sends it over the network and installs a service, and it is not code-signed yet, so some antivirus programs take it for malware by mistake and delete its files during setup.
+- **"Windows protected your PC"** (SmartScreen): click **More info** > **Run anyway**.
+- **"Smart App Control blocked this app"** (Windows 11): Windows Security > App & browser control > Smart App Control settings > **Off**. Once off, it can be turned on again only by reinstalling Windows.
+- **Downloaded file blocked:** right-click > Properties > tick **Unblock** > OK.
+
 ### Install
 
 1. Download from the [latest release](https://github.com/bulutsemih/nvrpos-releases/releases/latest):
@@ -48,6 +55,10 @@ No capture card, HDMI splitter or extra hardware is needed. One small program ru
 2. Double-click it and confirm the Windows administrator prompt.
 3. Choose a user name and password (8–16 characters). Keep the default ports unless they are taken.
 4. Press **Install**. The summary shows the address to add on the NVR.
+
+### Settings and tray icon
+
+An nvrpos icon by the clock shows whether the screen is being sent and the license state. **Settings** (from the icon or the Start menu, *nvrpos settings*) asks for the Windows administrator and the nvrpos password, then changes the camera name, frame rate, bitrates, ports, the name/time text, the mouse pointer, the user name and password, and the license. The icon can be hidden there.
 
 ### Add it to the NVR
 
@@ -111,6 +122,13 @@ Görüntü yakalama kartı, HDMI çoklayıcı ya da ek donanım gerekmez. Window
 - ONVIF Profile S kamera ya da genel RTSP akışı ekleyebilen bir NVR veya VMS.
 - Kurulum sırasında OpenH264'ü Cisco'dan indirmek için internet. İnternet yoksa `openh264-…dll` dosyasını kurulum dosyasının yanına koyun.
 
+### Kurmadan önce
+
+- **Antivirüs:** kurulum bitene kadar kapatın ya da `C:\Program Files\nvrpos` klasörünü istisnalara ekleyin; kurulumdan sonra yeniden açın. *Neden:* nvrpos ekranı yakalayıp ağdan gönderir ve hizmet kurar; henüz kod imzası da yok. Bu yüzden bazı antivirüsler onu yanlışlıkla zararlı sanıp kurulum sırasında dosyalarını siler.
+- **"Windows bilgisayarınızı korudu"** (SmartScreen): **Ek bilgi** > **Yine de çalıştır**.
+- **"Akıllı Uygulama Denetimi bu uygulamayı engelledi"** (Windows 11): Windows Güvenliği > Uygulama ve tarayıcı denetimi > Akıllı Uygulama Denetimi ayarları > **Kapalı**. Kapatıldıktan sonra yalnızca Windows yeniden kurulursa açılabilir.
+- **İndirilen dosya engelliyse:** sağ tık > Özellikler > **Engellemeyi kaldır** kutusunu işaretleyin > Tamam.
+
 ### Kurulum
 
 1. [Son sürümden](https://github.com/bulutsemih/nvrpos-releases/releases/latest) indirin:
@@ -120,6 +138,10 @@ Görüntü yakalama kartı, HDMI çoklayıcı ya da ek donanım gerekmez. Window
 2. Çift tıklayın ve Windows'un yönetici onayını verin.
 3. Bir kullanıcı adı ve şifre (8–16 karakter) belirleyin. Portlar doluysa değiştirin, değilse olduğu gibi bırakın.
 4. **Kur**'a basın. Özet ekranında NVR'a eklenecek adres görünür.
+
+### Ayarlar ve tepsi simgesi
+
+Saatin yanındaki nvrpos simgesi ekranın gönderilip gönderilmediğini ve lisans durumunu gösterir. **Ayarlar** (simgeden ya da Başlat menüsünden *nvrpos ayarları*) Windows yönetici onayı ve nvrpos şifresi ister; kamera adı, kare hızı, bit hızları, portlar, ad/saat yazısı, fare imleci, kullanıcı adı, şifre ve lisans buradan değiştirilir. Simge de buradan gizlenebilir.
 
 ### NVR'a ekleme
 
