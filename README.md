@@ -24,7 +24,7 @@ No capture card, HDMI splitter or extra hardware is needed. One small program ru
 ### Features
 
 - **ONVIF Profile S:** NVRs find it on the network (WS-Discovery) or you add it by IP address.
-- **H.264 over RTSP:** a main stream (up to 1920×1080, 15 fps by default) and a light sub stream for live view. RTSP over TCP or UDP.
+- **H.264 over RTSP:** a main stream (up to 1920×1080, 10 fps by default) and a light sub stream for live view. RTSP over TCP or UDP.
 - **JPEG snapshot** for NVR thumbnails and events.
 - **Camera name and date/time** written on the picture (can be turned off).
 - **Runs as a Windows service:** it starts with Windows and records the sign-in screen and whichever user is signed in. It follows user switching.
@@ -107,7 +107,7 @@ Görüntü yakalama kartı, HDMI çoklayıcı ya da ek donanım gerekmez. Window
 ### Özellikler
 
 - **ONVIF Profile S:** NVR'lar onu ağda bulur (WS-Discovery) ya da IP adresiyle elle eklersiniz.
-- **RTSP üzerinden H.264:** ana akış (en fazla 1920×1080, varsayılan 15 fps) ve canlı izleme için hafif bir alt akış. RTSP TCP ya da UDP ile çalışır.
+- **RTSP üzerinden H.264:** ana akış (en fazla 1920×1080, varsayılan 10 fps) ve canlı izleme için hafif bir alt akış. RTSP TCP ya da UDP ile çalışır.
 - NVR küçük resimleri ve olaylar için **JPEG anlık görüntü**.
 - Görüntü üzerinde **kamera adı ve tarih/saat** yazısı (kapatılabilir).
 - **Windows hizmeti olarak çalışır:** Windows ile birlikte açılır. Giriş ekranını ve oturum açan kullanıcıyı kaydeder, kullanıcı değişince onu takip eder.
