@@ -41,7 +41,6 @@ No capture card, HDMI splitter or extra hardware is needed. One small program ru
 
 ### Before installing
 
-- **Antivirus:** turn it off until setup ends, or add `C:\Program Files\nvrpos` as an exception; turn it back on afterwards. *Why:* nvrpos captures the screen, sends it over the network and installs a service, and it is not code-signed yet, so some antivirus programs take it for malware by mistake and delete its files during setup.
 - **"Windows protected your PC"** (SmartScreen): click **More info** > **Run anyway**.
 - **"Smart App Control blocked this app"** (Windows 11): Windows Security > App & browser control > Smart App Control settings > **Off**. Once off, it can be turned on again only by reinstalling Windows.
 - **Downloaded file blocked:** right-click > Properties > tick **Unblock** > OK.
@@ -124,7 +123,6 @@ Görüntü yakalama kartı, HDMI çoklayıcı ya da ek donanım gerekmez. Window
 
 ### Kurmadan önce
 
-- **Antivirüs:** kurulum bitene kadar kapatın ya da `C:\Program Files\nvrpos` klasörünü istisnalara ekleyin; kurulumdan sonra yeniden açın. *Neden:* nvrpos ekranı yakalayıp ağdan gönderir ve hizmet kurar; henüz kod imzası da yok. Bu yüzden bazı antivirüsler onu yanlışlıkla zararlı sanıp kurulum sırasında dosyalarını siler.
 - **"Windows bilgisayarınızı korudu"** (SmartScreen): **Ek bilgi** > **Yine de çalıştır**.
 - **"Akıllı Uygulama Denetimi bu uygulamayı engelledi"** (Windows 11): Windows Güvenliği > Uygulama ve tarayıcı denetimi > Akıllı Uygulama Denetimi ayarları > **Kapalı**. Kapatıldıktan sonra yalnızca Windows yeniden kurulursa açılabilir.
 - **İndirilen dosya engelliyse:** sağ tık > Özellikler > **Engellemeyi kaldır** kutusunu işaretleyin > Tamam.
